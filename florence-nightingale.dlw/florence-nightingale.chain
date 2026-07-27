@@ -1,0 +1,9 @@
+ROOT0-DLW-CHAIN-v1
+index : 1732
+slug  : florence-nightingale
+seal  : eea2d3348d4357e5cd79b972df243a99fab3ddff4b8e2ef5eaf2352a9b7c1a7e
+prev  : c69762364816a1669caf31663654b8abbe4caefdb57760c7a95a3cfbe80fdef4
+link  : 8a19dc31159343a95f17d9332a3cdf648806b3fa235ea2249d5560a801b8f13d
+head  : 0efc3875cc66958e5be434abe35ae2c6e87903b671826b0d7e01151851fd1128
+
+— the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
